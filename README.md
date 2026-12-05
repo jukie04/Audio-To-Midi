@@ -139,4 +139,5 @@ python -m unittest discover -s tests -v
 
 ## License
 
-Phát hành theo giấy phép **MIT License**. Bạn tự do sử dụng, chỉnh sửa và đóng góp cho dự án.
+Phát hành theo giấy phép **MIT License**.  
+**© Make by Jukie**
