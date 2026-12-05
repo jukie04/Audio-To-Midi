@@ -1,0 +1,14 @@
+# Core Desktop UI (Windows / macOS / Linux)
+PySide6>=6.6.0
+
+# Audio Processing & MIDI Generation
+numpy>=1.24.0
+scipy>=1.11.0
+librosa>=0.10.1
+soundfile>=0.12.1
+pretty_midi>=0.2.10
+
+# Optional (Recommended for AI polyphonic accuracy on complex/reverberant audio):
+# Uncomment below if using Python 3.10 or 3.11 (or install via: pip install basic-pitch[onnx])
+# basic-pitch>=0.3.2
+# onnxruntime>=1.16.0
